@@ -1,0 +1,9 @@
+torch
+numpy
+pandas
+fastapi
+uvicorn[standard]
+scikit-learn
+streamlit
+optuna   # optional for hyperparameter tuning
+requests
